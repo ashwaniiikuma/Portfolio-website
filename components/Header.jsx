@@ -78,8 +78,8 @@ const Header = () => {
         </Link>
 
         <a
-  href="/resume-ashwani.pdf"
-  download="resume-ashwani.pdf"
+  href="/Ashwani_resume.pdf"
+  download="Ashwani_resume.pdf"
   className="px-8 py-3.5 border rounded-full border-gray-300 dark:border-white/50 flex items-center gap-2"
 >
   <span>My resume</span>

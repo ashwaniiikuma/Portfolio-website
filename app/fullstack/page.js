@@ -98,6 +98,8 @@ const FullstackServicePage = () => {
           </div>
         </div>
 
+
+
         {/* CARD 2: URL SHORTENER / UTILITY APP */}
         <div className="border border-gray-300 dark:border-white/20 p-6 rounded-2xl bg-white/50 dark:bg-white/5 backdrop-blur-sm shadow-sm hover:shadow-md transition">
           <div className="w-full h-52 bg-gray-200 dark:bg-gray-800 rounded-xl mb-5 overflow-hidden relative">
@@ -123,6 +125,40 @@ const FullstackServicePage = () => {
             </a>
             <a 
               href="https://www.bitlinksapp.online/" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-indigo-600 dark:text-indigo-400 hover:underline"
+            >
+              Live App →
+            </a>
+          </div>
+        </div>
+
+         {/* CARD 1: FULLSTACK WEB APP */}
+        <div className="border border-gray-300 dark:border-white/20 p-6 rounded-2xl bg-white/50 dark:bg-white/5 backdrop-blur-sm shadow-sm hover:shadow-md transition">
+          <div className="w-full h-52 bg-gray-200 dark:bg-gray-800 rounded-xl mb-5 overflow-hidden relative">
+            <Image 
+              src="/employee manegement.png" 
+              alt="Employee Management System" 
+              fill 
+              className="object-cover"
+            />
+          </div>
+          <h4 className="text-xl font-bold mb-2">Employee Management System</h4>
+          <p className="text-sm text-gray-600 dark:text-white/70 mb-4">
+            A full-stack employee management system built with Next.js, Prisma ORM, and Aiven MySQL. Features complete CRUD operations, dynamic routing, responsive Tailwind CSS UI, and Vercel CI/CD deployment.
+          </p>
+          <div className="flex gap-4 text-sm font-medium">
+            <a 
+              href="https://github.com/ashwaniiikuma/Employee-Management-system" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-indigo-600 dark:text-indigo-400 hover:underline"
+            >
+              GitHub Repo →
+            </a>
+            <a 
+              href="https://employee-management-system-khaki-zeta.vercel.app/employees" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="text-indigo-600 dark:text-indigo-400 hover:underline"
