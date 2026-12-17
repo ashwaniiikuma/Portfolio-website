@@ -28,7 +28,7 @@ const Services = ({ isDarkMode }) => {
         transition={{ duration: 0.3, delay: 0.3 }}
         className='text-center text-4xl md:text-5xl font-serif text-gray-900 dark:text-white'
       >
-        My Services
+        My Skills
       </motion.h2>
 
       <motion.p 

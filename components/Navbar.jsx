@@ -143,8 +143,8 @@ const Navbar = ({ isDarkMode, setIsDarkMode }) => {
             </Link>
           </li>
           <li>
-            <Link href="#services" className="text-gray-800 dark:text-white text-base font-semibold hover:text-blue-600 transition-colors block" onClick={closeMenu}>
-              Services
+            <Link href="#skills" className="text-gray-800 dark:text-white text-base font-semibold hover:text-blue-600 transition-colors block" onClick={closeMenu}>
+              Skills
             </Link>
           </li>
           <li>

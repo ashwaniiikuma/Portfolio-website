@@ -39,6 +39,9 @@ import nextjs_icon from './nextjs_icon.png';
 import right_arrow_bold from './right-arrow-bold.png';
 import right_arrow_bold_dark from './right-arrow-bold-dark.png';
 import portfolio_img from './portfolio-img.jpeg';
+import MySQL from './MySQL.png'
+import vercel from './Vercel.png'
+import GitHub from './GitHub.png'
 import next from 'next';
 
 export const assets = {
@@ -48,6 +51,9 @@ export const assets = {
     edu_icon,
     edu_icon_dark,
     project_icon,
+    GitHub,
+    MySQL,
+    vercel,
     project_icon_dark,
     vscode,
     nodejs,
@@ -136,11 +142,11 @@ export const skillsData = [
 ];
 
 export const infoList = [
-    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Skills & Tools', description: 'HTML, CSS, JavaScript React.Js, Next.Js , Node.js, express.js, MongoDB, Mysql' },
+    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Skills & Tools', description: 'HTML, CSS, JavaScript React.Js, Next.Js, Node.js, express.js, MongoDB, Mysql, GitHub, BootStrap, TypeScript, Prisma ORM,' ,  },
     { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'Polytechnic in Computer Science' },
     { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Projects', description: 'Built more than 5 projects' }
 ];
 
 export const toolsData = [
-    assets.vscode, assets.javascript, assets.nextjs_icon,, assets.nodejs, assets.express, assets.react, assets.mongodb,  assets.git,  assets.postman, 
+    assets.vscode, assets.javascript, assets.nextjs_icon,, assets.nodejs, assets.express, assets.react, assets.mongodb, assets.MySQL, assets.git, assets.GitHub, assets.postman, assets.vercel
 ];
